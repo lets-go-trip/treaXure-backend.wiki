@@ -1,4 +1,3 @@
-
 # 📚 Xplore Wiki  
 
 [🧭 Home](./)  
@@ -16,9 +15,8 @@
 [🔗 API 명세](./api-spec)
 
 🧪 테스트 전략  
-  - [테스트 종류 및 기술](./test-strategy)
-  - [단위/통합/슬라이스 테스트 비교](./test-comparison)
-  - [커버리지 및 도구](./coverage)
+  - [Spring 기반 테스트 종류 및 기술](./test-strategy)
+  - [현업에서 가장 자주 쓰는 Spring 테스트 TOP 3](./test-comparison)
 
 🤔 고민의 흔적  
   - [Spring](./spring)
