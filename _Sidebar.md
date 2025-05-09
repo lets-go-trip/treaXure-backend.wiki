@@ -1,7 +1,7 @@
 
 # 📚 Xplore Wiki
 
-- [🧭 Home](./)
+[🧭 Home](./)
 - ✨ 소개
   - [프로젝트 소개](./intro)
   - [사용 설명서](./guide)
