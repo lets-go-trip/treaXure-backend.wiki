@@ -1,4 +1,3 @@
-
 # 🧭 Xplore Wiki
 
 > **Xplore**는 여행지 추천, 미션 수행, 보물찾기 등 다양한 기능을 제공하는 **탐험 기반 여행 서비스**입니다.  
@@ -18,6 +17,31 @@
 - [사용 설명서](./guide)
 - [설치 가이드](./install)
 - [환경 변수](./env)
+
+## 🧱 시스템 구성
+- [아키텍처 다이어그램](./architecture)
+- [기능 목록](./features)
+- [릴리즈 노트](./release-notes)
+
+## 🔗 API 명세
+- [API 스펙 문서](./api-spec)
+- [Swagger UI (외부 링크)](https://your-domain/swagger-ui.html) ← 실제 링크로 교체하세요
+
+## 🧪 테스트 전략
+- [테스트 종류 및 기술](./test-strategy)
+- [단위/통합/슬라이스 테스트 비교](./test-comparison)
+- [커버리지 및 도구](./coverage)
+
+---
+
+## 👨‍👨‍👦‍👦 팀원 소개
+
+| 이름 | 프로필 | 역할 |
+|------|--------|------|
+| 유소은 | <img src="https://github.com/YuSoeun.png" width="80"/> | 프론트엔드 / 백엔드 |
+| 노다빈 | <img src="https://github.com/nodb.png" width="80"/> | 프론트엔드 / 백엔드 |
+
+---
 
 ## 🤔 고민의 흔적
 
@@ -43,9 +67,4 @@
 - [4주차](./sprint-week4)
 
 ## 📑 주간 회고
-- [📝 1주차 회고](./retrospect-week1)
-- [📝 2주차 회고](./retrospect-week2)
-- [📝 3주차 회고](./retrospect-week3)
-- [📝 4주차 회고](./retrospect-week4)
-
----
+- [📝 1주차 회고](./ret)
