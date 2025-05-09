@@ -57,7 +57,7 @@
 - [4주차](./sprint-week4)
 
 ## 📑 주간 회고
-- [📝 1주차 회고](./ret-week1) ← to be
-- [📝 2주차 회고](./ret-week2) ← to be
-- [📝 3주차 회고](./ret-week3) ← to be
-- [📝 4주차 회고](./ret-week4) ← to be
+- [📝 1주차 회고](./ret-week1)
+- [📝 2주차 회고](./ret-week2)
+- [📝 3주차 회고](./ret-week3)
+- [📝 4주차 회고](./ret-week4)
