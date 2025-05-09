@@ -30,7 +30,7 @@
   - [3주차 Tech Post](./blog-week3)
   - [4주차 Tech Post](./blog-week4)
 
-⛹🏻 주간 스프린트  
+⛹🏻 주간 스프린트 - 데일리 스크럼  
   - [1주차](./sprint-week1)
   - [2주차](./sprint-week2)
   - [3주차](./sprint-week3)
