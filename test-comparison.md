@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1>현업에서 가장 자주 쓰는 Spring 테스트 TOP 3</h2>
+<!--StartFragment--><h1>현업에서 가장 자주 쓰는 Spring 테스트 TOP 3</h1>
 <ol>
 <li><strong>단위 테스트 (Mockito 기반)</strong> → <code>Service</code> 계층 테스트</li>
 <li><strong>슬라이스 테스트 (<code>@DataJpaTest</code>)</strong> → <code>Repository</code> 계층 검증</li>
