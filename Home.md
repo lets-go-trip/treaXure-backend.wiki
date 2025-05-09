@@ -13,7 +13,7 @@
 ---
 
 ## ✨ 소개
-- [프로젝트 소개](./intro)
+- [프로젝트 소개](https://github.com/lets-go-trip/Xplore-backend/blob/main/README.md)
 - [사용 설명서](./guide)
 - [설치 가이드](./install)
 - [환경 변수](./env)
