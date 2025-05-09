@@ -34,15 +34,6 @@
 
 ---
 
-## 👨‍👨‍👦‍👦 팀원 소개
-
-| 이름 | 프로필 | 역할 |
-|------|--------|------|
-| 유소은 | <img src="https://github.com/YuSoeun.png" width="80"/> | 프론트엔드 / 백엔드 |
-| 노다빈 | <img src="https://github.com/nodb.png" width="80"/> | 프론트엔드 / 백엔드 |
-
----
-
 ## 🤔 고민의 흔적
 
 | 주제 | 설명 |
@@ -51,6 +42,15 @@
 | [DataBase](./db) | 쿼리 최적화, 트랜잭션 이슈 등 |
 | [트러블슈팅](./troubleshooting) | 문제 해결 과정 기록 |
 | [운영 가이드](./operations) | 배포, 환경설정 등 실전 운영 정보 |
+
+---
+
+## 👨‍👨‍👦‍👦 팀원 소개
+
+| 이름 | 프로필 | 역할 |
+|------|--------|------|
+| 유소은 | <img src="https://github.com/YuSoeun.png" width="80"/> | 프론트엔드 / 백엔드 |
+| 노다빈 | <img src="https://github.com/nodb.png" width="80"/> | 프론트엔드 / 백엔드 |
 
 ---
 
