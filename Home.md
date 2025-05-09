@@ -23,14 +23,13 @@
 - [기능 목록](./features)
 - [릴리즈 노트](./release-notes)
 
-## 🔗 API 명세
-- [API 스펙 문서](./api-spec)
-- [Swagger UI (외부 링크)](https://your-domain/swagger-ui.html) ← 실제 링크로 교체하세요
+## 🔗 ERD, API 명세
+- [ERD](https://www.erdcloud.com/d/i2b3cP43jFWM5vFBH)
+- [Swagger UI (외부 링크)](https://your-domain/swagger-ui.html) ← 실제 링크로 교체 예정
 
 ## 🧪 테스트 전략
 - [Spring 기반 테스트 종류 및 기술](./test-strategy)
 - [현업에서 가장 자주 쓰는 Spring 테스트 TOP 3](./test-comparison)
-- [커버리지 및 도구](./coverage)
 
 ---
 
