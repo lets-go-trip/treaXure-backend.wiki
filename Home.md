@@ -28,8 +28,8 @@
 - [Swagger UI (외부 링크)](https://your-domain/swagger-ui.html) ← 실제 링크로 교체하세요
 
 ## 🧪 테스트 전략
-- [테스트 종류 및 기술](./test-strategy)
-- [단위/통합/슬라이스 테스트 비교](./test-comparison)
+- [Spring 기반 테스트 종류 및 기술](./test-strategy)
+- [현업에서 가장 자주 쓰는 Spring 테스트 TOP 3](./test-comparison)
 - [커버리지 및 도구](./coverage)
 
 ---
