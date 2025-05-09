@@ -14,14 +14,14 @@
 
 ## ✨ 소개
 - [프로젝트 소개](https://github.com/lets-go-trip/Xplore-backend/blob/main/README.md)
-- [사용 설명서](./guide)
-- [설치 가이드](./install)
-- [환경 변수](./env)
+- [사용 설명서](./guide) ← to be
+- [설치 가이드](./install) ← to be
+- [환경 변수](./env) ← to be
 
 ## 🧱 시스템 구성
-- [아키텍처 다이어그램](./architecture)
-- [기능 목록](./features)
-- [릴리즈 노트](./release-notes)
+- [아키텍처 다이어그램](./architecture) ← to be
+- [기능 목록](./features) ← to be
+- [릴리즈 노트](./release-notes) ← to be
 
 ## 🔗 ERD, API 명세
 - [ERD](https://www.erdcloud.com/d/i2b3cP43jFWM5vFBH)
@@ -34,13 +34,10 @@
 ---
 
 ## 🤔 고민의 흔적
-
-| 주제 | 설명 |
-|------|------|
-| [Spring](./spring) | DI, 트랜잭션, 테스트 등 핵심 기술 정리 |
-| [DataBase](./db) | 쿼리 최적화, 트랜잭션 이슈 등 |
-| [트러블슈팅](./troubleshooting) | 문제 해결 과정 기록 |
-| [운영 가이드](./operations) | 배포, 환경설정 등 실전 운영 정보 |
+- [1주차 Tech Post](./blog-week1) ← to be
+- [2주차 Tech Post](./blog-week2) ← to be
+- [3주차 Tech Post](./blog-week3) ← to be
+- [4주차 Tech Post](./blog-week4) ← to be
 
 ---
 
@@ -53,20 +50,14 @@
 
 ---
 
-## 📝 개발 블로그
-- [1주차 Tech Post](./blog-week1)
-- [2주차 Tech Post](./blog-week2)
-- [3주차 Tech Post](./blog-week3)
-- [4주차 Tech Post](./blog-week4)
-
 ## ⛹🏻 주간 스프린트
 - [1주차](./sprint-week1)
-- [2주차](./sprint-week2)
-- [3주차](./sprint-week3)
-- [4주차](./sprint-week4)
+- [2주차](./sprint-week2) ← to be
+- [3주차](./sprint-week3) ← to be
+- [4주차](./sprint-week4) ← to be
 
 ## 📑 주간 회고
-- [📝 1주차 회고](./ret-week1)
-- [📝 2주차 회고](./ret-week2)
-- [📝 3주차 회고](./ret-week3)
-- [📝 4주차 회고](./ret-week4)
+- [📝 1주차 회고](./ret-week1) ← to be
+- [📝 2주차 회고](./ret-week2) ← to be
+- [📝 3주차 회고](./ret-week3) ← to be
+- [📝 4주차 회고](./ret-week4) ← to be
