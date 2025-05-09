@@ -1,2 +1,5 @@
----
-[🏠 홈으로 돌아가기](home)
+## _Footer
+
+- [Go Home](./)
+- [프로젝트 소개](./intro)
+- [GitHub Repository](https://github.com/lets-go-trip/Xplore-backend) 
