@@ -50,11 +50,11 @@
 
 ---
 
-## ⛹🏻 주간 스프린트
+## ⛹🏻 주간 스프린트 - 데일리 스크럼
 - [1주차](./sprint-week1)
-- [2주차](./sprint-week2) ← to be
-- [3주차](./sprint-week3) ← to be
-- [4주차](./sprint-week4) ← to be
+- [2주차](./sprint-week2)
+- [3주차](./sprint-week3)
+- [4주차](./sprint-week4)
 
 ## 📑 주간 회고
 - [📝 1주차 회고](./ret-week1) ← to be
