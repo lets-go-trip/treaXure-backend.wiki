@@ -1,3 +1,4 @@
+
 # 🧭 Xplore Wiki
 
 > **Xplore**는 여행지 추천, 미션 수행, 보물찾기 등 다양한 기능을 제공하는 **탐험 기반 여행 서비스**입니다.  
@@ -12,6 +13,12 @@
 
 ---
 
+## ✨ 소개
+- [프로젝트 소개](./intro)
+- [사용 설명서](./guide)
+- [설치 가이드](./install)
+- [환경 변수](./env)
+
 ## 🤔 고민의 흔적
 
 | 주제 | 설명 |
@@ -23,9 +30,22 @@
 
 ---
 
-## 🗓️ 최근 업데이트
+## 📝 개발 블로그
+- [1주차 Tech Post](./blog-week1)
+- [2주차 Tech Post](./blog-week2)
+- [3주차 Tech Post](./blog-week3)
+- [4주차 Tech Post](./blog-week4)
 
-- **2025-05-10**: 트러블슈팅 첫 사례 등록 예정  
-- **2025-05-08**: 위키 템플릿 및 작성 가이드 추가
+## ⛹🏻 주간 스프린트
+- [1주차](./sprint-week1)
+- [2주차](./sprint-week2)
+- [3주차](./sprint-week3)
+- [4주차](./sprint-week4)
+
+## 📑 주간 회고
+- [📝 1주차 회고](./retrospect-week1)
+- [📝 2주차 회고](./retrospect-week2)
+- [📝 3주차 회고](./retrospect-week3)
+- [📝 4주차 회고](./retrospect-week4)
 
 ---
