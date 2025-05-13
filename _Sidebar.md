@@ -1,11 +1,7 @@
 # 📚 Xplore Wiki  
 
 [🧭 Home](./)  
-✨ 소개  
-  - [프로젝트 소개](./intro)
-  - [사용 설명서](./guide)
-  - [설치 가이드](./install)
-  - [환경 변수](./env)
+[프로젝트 소개](./intro)
 
 🧱 시스템 구성  
   - [아키텍처 다이어그램](./architecture)
