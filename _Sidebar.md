@@ -19,10 +19,8 @@
   - [현업에서 가장 자주 쓰는 Spring 테스트 TOP 3](./test-comparison)
 
 🤔 고민의 흔적  
-  - [Spring](./spring)
-  - [DataBase](./db)
+  - [고민한 것](./thinking)
   - [트러블슈팅](./troubleshooting)
-  - [운영 가이드](./operations)
 
 ⛹🏻 주간 스프린트 - 데일리 스크럼  
   - [1주차](./sprint-week1)
