@@ -1,4 +1,4 @@
-# Swagger UI `Failed to fetch` 해결 기록 (500 에러가 발생할 때)
+# Swagger JWT 토큰 관련 문제
 
 # 1. 오류 현상
 
