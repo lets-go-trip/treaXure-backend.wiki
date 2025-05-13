@@ -22,14 +22,10 @@
 
 ---
 
-- 
-    - **Step 1 버전 다운그레이드**
-    - `springdoc-openapi-starter-webmvc-ui` **2.5.0 → 2.3.0**
+- **Step 1 버전 다운그레이드**
     - Gradle plugins:
         - `org.springframework.boot` **3.4.5 → 3.4.0**
         - `io.spring.dependency-management` **1.1.7 → 1.1.5**
-    - 
-    - 
     - 버전을 낮추면 500 오류는 즉시 사라지지만, 스키마 경고는 여전히 존재
 - **Step 2 `@Hidden` 어노테이션 적용**
     - `@RestControllerAdvice` 클래스에 `@Hidden` 추가하여 Swagger 스캔 제외
@@ -37,7 +33,7 @@
 - **Step 3 재검증**
     - DevTools 200 OK·OPTIONS 204 확인
 
-`@Hidden` 어노테이션 적용**
+**`@Hidden` 어노테이션 적용**
 
 - `@RestControllerAdvice` 클래스에 `@Hidden` 추가하여 Swagger 스캔 제외
 - 버전을 2.5.0 으로 복원해도 500 오류 재발하지 않음
