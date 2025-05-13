@@ -33,14 +33,6 @@
 
 ---
 
-## 🤔 고민의 흔적
-- [1주차 Tech Post](./blog-week1) ← to be
-- [2주차 Tech Post](./blog-week2) ← to be
-- [3주차 Tech Post](./blog-week3) ← to be
-- [4주차 Tech Post](./blog-week4) ← to be
-
----
-
 ## 👨‍👨‍👦‍👦 팀원 소개
 
 | 이름 | 프로필 | 역할 |
