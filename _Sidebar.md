@@ -24,12 +24,6 @@
   - [트러블슈팅](./troubleshooting)
   - [운영 가이드](./operations)
 
-📝 개발 블로그  
-  - [1주차 Tech Post](./blog-week1)
-  - [2주차 Tech Post](./blog-week2)
-  - [3주차 Tech Post](./blog-week3)
-  - [4주차 Tech Post](./blog-week4)
-
 ⛹🏻 주간 스프린트 - 데일리 스크럼  
   - [1주차](./sprint-week1)
   - [2주차](./sprint-week2)
