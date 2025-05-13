@@ -2,6 +2,7 @@
 
 > **Xplore**는 여행지 추천, 미션 수행, 보물찾기 등 다양한 기능을 제공하는 **탐험 기반 여행 서비스**입니다.  
 > 이 Wiki는 백엔드 개발 및 운영 과정에서의 기술적 이슈, 시스템 아키텍처, 트러블슈팅 사례를 기록하며 **지식 공유와 협업**을 위해 만들어졌습니다.
+- [프로젝트 소개](https://github.com/lets-go-trip/Xplore-backend/blob/main/README.md)
 
 ---
 
@@ -12,16 +13,9 @@
 
 ---
 
-## ✨ 소개
-- [프로젝트 소개](https://github.com/lets-go-trip/Xplore-backend/blob/main/README.md)
-- [사용 설명서](./guide) ← to be
-- [설치 가이드](./install) ← to be
-- [환경 변수](./env) ← to be
-
 ## 🧱 시스템 구성
 - [아키텍처 다이어그램](./architecture) ← to be
 - [기능 목록](./features) ← to be
-- [릴리즈 노트](./release-notes) ← to be
 
 ## 🔗 ERD, API 명세
 - [ERD](https://www.erdcloud.com/d/i2b3cP43jFWM5vFBH)
