@@ -14,7 +14,7 @@
 ---
 
 ## 🧱 시스템 구성
-- [아키텍처 다이어그램](./architecture) ← to be
+- [아키텍처 다이어그램](./architecture)
 - [기능 목록](./features) ← to be
 
 ## 🔗 ERD, API 명세
