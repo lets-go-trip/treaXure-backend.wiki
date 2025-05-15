@@ -18,7 +18,7 @@
   - [고민한 것](./thinking)
   - [트러블슈팅](./troubleshooting)
 
-⛹🏻 주간 스프린트 - 데일리 스크럼  
+⛹🏻 데일리 스크럼  
   - [1주차](./sprint-week1)
   - [2주차](./sprint-week2)
   - [3주차](./sprint-week3)
