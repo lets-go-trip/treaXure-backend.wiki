@@ -32,15 +32,70 @@
     - 엔티티와 DB 테이블에서의 PK 변수명 테이블명_id로 통일 예정
 
 ### 5월 13일 2025
-- **어제 한 일**:  
-  - [어제 한 일 1]
-  - [어제 한 일 2]
-  
-- **오늘 할 일**:  
-  - [오늘 할 일 1]
-  - [오늘 할 일 2]
-  
-- **이슈**:  
-  - [문제 또는 이슈]
 
-<!-- 5월 13일부터 5월 18일까지 반복 -->
+- **어제 한 일**:
+    - [소은]
+        - [x]  엔티티, PK 이름 통합 변경
+        - 사용자 CRUD 구현
+            - [x]  컨트롤러 , 서비스, dto 구현
+            - [ ]  Swagger 사용하여 테스트 → 오늘 오전 중 완료 예정
+    - [다빈]
+        - FE
+            - [ ]  MissionDetail 페이지 UI 제작
+        - BE
+            - [x]  장소, 미션 CRUD 구현
+                - [x]  컨트롤러 구현
+                - [x]  서비스 구현
+                - [x]  Swagger 테스트
+- **오늘 할 일**:
+    - [소은]
+        - [x]  Member 부분 스웨거 에러 디버깅해서 pr요청 날리기
+        - [x]  어떤 S3 쓸지 찾기
+        - [x]  아키텍처 설계
+        - [ ]  AWS 설정 (lightsail, S3, RDS)
+    - [다빈]
+        - FE
+            - MissionDetail 페이지 UI 이어서 제작
+        - BE
+            - 장소, 미션 CRUD 구현
+                - 컨트롤러 구현
+                - 서비스 구현
+                - Swagger 테스트
+- **이슈**:
+    - swagger  어노테이션(ApiResponse)으로 인한 가독성 저하
+        - 간소화하는 것으로 결정
+    - join할 때 직렬화가 되지 않으면 오류 발생
+        - `JsonIgnoreProperties`
+    - **Swagger와 @RestControllerAdvice 충돌 문제**
+        - https://velog.io/@hann1233/RestControllerAdvice%EC%99%80-Swagger%EC%B6%A9%EB%8F%8C
+
+### 5월 15일 2025
+
+- **13-14 한 일**:
+    - [소은]
+        - [x]  Member 부분 스웨거 에러 디버깅해서 pr요청 날리기
+        - [x]  어떤 S3 쓸지 찾기
+        - [x]  아키텍처 설계
+        - [x]  AWS 시스템 아키텍처 만드는 순서 정리 (S3, RDS, Lamda 등)
+        - [ ]  AWS S3 설정하고, 이미지 넣기
+        
+    - [다빈]
+        - FE
+            - [x]  SignIn SignUp 페이지 UI 제작
+            - [ ]  MissionDetail 페이지 UI 이어서 제작
+        - BE
+            - [x]  장소, 미션 CRUD 구현
+            - [x]  Auth CRUD 구현
+- **오늘 할 일**:
+    - [소은]
+        - [ ]  AWS S3 설정하고, 이미지 넣기
+    - [다빈]
+        - FE
+            - SignIn SignUp 페이지 UI 이어서 제작
+        - BE
+            - OAuth
+                - KAKAO
+                - NAVER
+                - GOOGLE
+- **이슈**:
+    - 깃허브 병합 전략 관련
