@@ -16,8 +16,6 @@
 ## 🧱 시스템 구성
 - [아키텍처 다이어그램](./architecture)
 - [기능 목록](./features) ← to be
-
-## 🔗 ERD, API 명세
 - [ERD](https://www.erdcloud.com/d/i2b3cP43jFWM5vFBH)
 - [Swagger UI (외부 링크)](https://your-domain/swagger-ui.html) ← 실제 링크로 교체 예정
 
@@ -25,8 +23,10 @@
 - [Spring 기반 테스트 종류 및 기술](./test-strategy)
 - [현업에서 가장 자주 쓰는 Spring 테스트 TOP 3](./test-comparison)
 
+---
+
 ## 🤔 고민의 흔적  
-- [고민한 것](./thinking)
+- [기술 선택, 보안 문제 관련 고민](./thinking)
 - [트러블슈팅](./troubleshooting)
 
 ---
