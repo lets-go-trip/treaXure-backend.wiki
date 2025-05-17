@@ -7,16 +7,17 @@
   - [아키텍처 다이어그램](./architecture)
   - [기능 목록](./features)
   - [릴리즈 노트](./release-notes)
+  - [🔗 API 명세](./api-spec)
 
-[🔗 API 명세](./api-spec)
+🤔 고민의 흔적  
+  - [고민한 것](./thinking)
+  - [트러블슈팅](./troubleshooting)
 
 🧪 테스트 전략  
   - [Spring 기반 테스트 종류 및 기술](./test-strategy)
   - [현업에서 가장 자주 쓰는 Spring 테스트 TOP 3](./test-comparison)
 
-🤔 고민의 흔적  
-  - [고민한 것](./thinking)
-  - [트러블슈팅](./troubleshooting)
+***
 
 ⛹🏻 데일리 스크럼  
   - [1주차](./sprint-week1)
