@@ -35,8 +35,8 @@
 
 | 이름 | 프로필 | 역할 |
 |------|--------|------|
-| 유소은 | <img src="https://github.com/YuSoeun.png" width="80"/> | 프론트엔드 / 백엔드 / **인프라** |
-| 노다빈 | <img src="https://github.com/nodb.png" width="80"/> | 프론트엔드 / 백엔드 |
+| 유소은 | <img src="https://github.com/YuSoeun.png" width="80"/> | 프론트엔드 / **백엔드** / **인프라** |
+| 노다빈 | <img src="https://github.com/nodb.png" width="80"/> | **프론트엔드** / **백엔드** |
 
 ---
 
