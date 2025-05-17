@@ -7,7 +7,9 @@
   - [아키텍처 다이어그램](./architecture)
   - [기능 목록](./features)
   - [릴리즈 노트](./release-notes)
-  - [🔗 API 명세](./api-spec)
+  - [API 명세](./api-spec)
+
+***
 
 🤔 고민의 흔적  
   - [고민한 것](./thinking)
