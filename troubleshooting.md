@@ -12,3 +12,7 @@
 [04. AWS Lambda Sharp 라이브러리 호환성 문제](./AWS-Lambda-Sharp-라이브러리-호환성-문제)  
 > Lambda의 실행 환경(`linux-arm64`)과 개발자의 로컬 빌드 환경(`darwin-arm64`)이 다름. `sharp`는 네이티브 바이너리를 포함하는 패키지로, **실행 환경에 맞게 빌드된 버전이 필요**  
 
+[05. WAF 설정, Lambda 재귀 호출 문제](./WAF-설정-Lambda-재귀-호출-문제)  
+> WAF 웹 ACL "treaxure-image-protection"이 CloudFront 배포와 연결되어 있지 않음에도 비용 발생
+> Lambda 함수(treaThumbFn)가 무한 루프에 빠짐
+
