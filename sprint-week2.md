@@ -99,3 +99,45 @@
                 - GOOGLE
 - **이슈**:
     - 깃허브 병합 전략 관련
+
+### 5월 16일 2025
+
+- **어제 한 일**:
+    - [소은]
+        - AWS S3 설정하고, 이미지 넣기
+            - [x]  **S3**: `xplore-static`, `xplore-images` 버킷 생성 및 CORS·LifeCycle 설정
+            - [x]  **CloudFront**: 배포 생성, OAC 연결, WAF WebACL 연결
+            - [x]  **SQS**: 큐·DLQ 생성, S3 ObjectCreated 이벤트 연결
+            - [x]  **Lambda**: `thumbSharpFn` 배포(환경 변수, sharp layer)
+            - [x]  **IAM**: EC2·Lambda 역할/정책 생성 및 연결
+            - [ ]  **Smoke Test**: Presigned 업로드 → 글 작성 → CF 이미지 조회 검증
+    - [다빈]
+        - FE
+            - [x]  아이콘
+            - [x]  로고
+- **오늘 할 일**:
+    - [소은]
+        - [x]  **Smoke Test**: Presigned 업로드 → 글 작성 → CF 이미지 조회 검증
+        - [x]  Vue.js 언어로 이미지 올려서 url 받아오는 코드 작성해보기
+    - [다빈]
+        - FE
+            - [ ]  SignIn SignUp 페이지 UI 이어서 제작
+        - BE
+            - [ ]  OAuth
+                - [ ]  KAKAO
+                - [ ]  NAVER
+                - [ ]  GOOGLE
+- **주말에 할 일**:
+    - [소은]
+        - [ ]  프론트 코드에 이미지 업로드 기능 반영
+        - [ ]  Spring AI 기반 사진 유사도 판별 코드 작성
+    - [다빈]
+        - FE
+            - [x]  SignIn SignUp 페이지 UI 이어서 제작
+        - BE
+            - [x]  OAuth
+                - [x]  KAKAO
+                - [x]  NAVER
+                - [x]  GOOGLE
+- **이슈**:
+    - 깃허브 병합 전략 관련
