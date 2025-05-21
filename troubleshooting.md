@@ -16,3 +16,5 @@
 > WAF 웹 ACL "treaxure-image-protection"이 CloudFront 배포와 연결되어 있지 않음에도 비용 발생
 > Lambda 함수(treaThumbFn)가 무한 루프에 빠짐
 
+[06. EC2에 Spring Boot 서버 배포 및 RDS 연결](./EC2에-SpringBoot-서버-배포-및-RDS-연결)  
+> 프로젝트 초기 배포 파이프라인 구축 과정에서 발생한 환경·데이터·배포 이슈와 해결 과정을 상세 기록
