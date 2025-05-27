@@ -25,10 +25,8 @@
   - [1주차](./sprint-week1)
   - [2주차](./sprint-week2)
   - [3주차](./sprint-week3)
-  - [4주차](./sprint-week4)
 
 📑 주간 회고  
   - [1주차 회고](./retrospect-week1)
   - [2주차 회고](./retrospect-week2)
   - [3주차 회고](./retrospect-week3)
-  - [4주차 회고](./retrospect-week4)
