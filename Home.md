@@ -15,7 +15,7 @@
 
 ## 🧱 시스템 구성
 - [아키텍처 다이어그램](./architecture)
-- [기능 목록](./features) ← to be
+- [기능 목록](https://nodb.notion.site/REST-API-1ecaec48863d80a58690f034aaebb157)
 - [ERD](https://www.erdcloud.com/d/i2b3cP43jFWM5vFBH)
 - [Swagger UI (외부 링크)](https://your-domain/swagger-ui.html) ← 실제 링크로 교체 예정
 
