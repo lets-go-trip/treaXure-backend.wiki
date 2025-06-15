@@ -18,3 +18,6 @@
 
 [06. EC2에 Spring Boot 서버 배포 및 RDS 연결](./EC2에-SpringBoot-서버-배포-및-RDS-연결)  
 > 프로젝트 초기 배포 파이프라인 구축 과정에서 발생한 환경·데이터·배포 이슈와 해결 과정을 상세 기록
+
+[07. Docker 메모리 고갈 문제 및 최적화](./Docker-메모리-고갈-문제-및-최적화)  
+> Docker 컨테이너가 Thread starvation 경고 후 강제 종료. EC2 t2.micro를 사용하기 때문에 메모리 최적화 필요
