@@ -30,3 +30,5 @@
   - [1주차 회고](./retrospect-week1)
   - [2주차 회고](./retrospect-week2)
   - [3주차 회고](./retrospect-week3)
+
+[후기](./retrospect)
