@@ -1,7 +1,7 @@
 # 📚 Xplore Wiki  
 
 - [🧭 Home](./)  
-- [프로젝트 소개](./intro)
+- [프로젝트 소개](https://github.com/lets-go-trip/Xplore-backend/blob/main/README.md)
 
 🧱 시스템 구성  
   - [아키텍처 다이어그램](./architecture)
