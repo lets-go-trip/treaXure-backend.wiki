@@ -6,7 +6,7 @@
 🧱 시스템 구성  
   - [아키텍처 다이어그램](./architecture)
   - [API 명세](https://nodb.notion.site/REST-API-1ecaec48863d80a58690f034aaebb157?source=copy_link)
-  - [Swagger UI (외부 링크](./api-spec)
+  - [Swagger UI (외부 링크)](./api-spec) -> to be
 
 ***
 
