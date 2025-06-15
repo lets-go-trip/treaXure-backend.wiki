@@ -5,8 +5,7 @@
 
 🧱 시스템 구성  
   - [아키텍처 다이어그램](./architecture)
-  - [기능 목록](./features)
-  - [릴리즈 노트](./release-notes)
+  - [API 명세](https://nodb.notion.site/REST-API-1ecaec48863d80a58690f034aaebb157?source=copy_link)
   - [API 명세](./api-spec)
 
 ***
