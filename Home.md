@@ -1,8 +1,7 @@
 # 🧭 Xplore Wiki
 
 > **Xplore**는 여행지 추천, 미션 수행, 보물찾기 등 다양한 기능을 제공하는 **탐험 기반 여행 서비스**입니다.  
-> 이 Wiki는 백엔드 개발 및 운영 과정에서의 기술적 이슈, 시스템 아키텍처, 트러블슈팅 사례를 기록하며 **지식 공유와 협업**을 위해 만들어졌습니다.
-
+> 이 Wiki는 백엔드 개발 및 운영 과정에서의 기술적 이슈, 시스템 아키텍처, 트러블슈팅 사례를 기록하며 **지식 공유와 협업**을 위해 만들어졌습니다.  
 [프로젝트 소개](https://github.com/lets-go-trip/Xplore-backend/blob/main/README.md)
 
 ---
@@ -45,10 +44,8 @@
 - [1주차](./sprint-week1)
 - [2주차](./sprint-week2)
 - [3주차](./sprint-week3)
-- [4주차](./sprint-week4)
 
 ## 📑 주간 회고
-- [📝 1주차 회고](./ret-week1)
-- [📝 2주차 회고](./ret-week2)
-- [📝 3주차 회고](./ret-week3)
-- [📝 4주차 회고](./ret-week4)
+- [📝 1주차 회고](./retrospect-week1)
+- [📝 2주차 회고](./retrospect-week2)
+- [📝 3주차 회고](./retrospect-week3)
